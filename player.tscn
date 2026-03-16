@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://d0wqxaq1sr2v2"]
+
+[ext_resource type="Script" uid="uid://cer8jtm0vb2yc" path="res://player.gd" id="1_4flbx"]
+[ext_resource type="Texture2D" uid="uid://ce8axbbrlq680" path="res://AllBird1.png" id="2_onrkg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_onrkg"]
+radius = 67.08204
+
+[node name="Player" type="Area2D" unique_id=3956722]
+script = ExtResource("1_4flbx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=699105135]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=577328126]
+position = Vector2(17, 0)
+shape = SubResource("CircleShape2D_onrkg")
+
+[node name="AllBird1" type="Sprite2D" parent="." unique_id=1546042391]
+position = Vector2(10, -17)
+scale = Vector2(7.8125, 8.86384)
+texture = ExtResource("2_onrkg")
+hframes = 4
+vframes = 7
